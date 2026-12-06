@@ -1,0 +1,1 @@
+import{bP as r,aw as n,ab as i,ax as c,bQ as p}from"./index-w1cOA_17.js";async function D(a,t){r(t);const e=n(a);return new Promise(s=>{i(a,async o=>{await c.addDataset(e,o,t),p(e),s()})})}export{D as a};
